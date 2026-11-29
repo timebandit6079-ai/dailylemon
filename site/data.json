@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-28",
-  "timestamp": "Saturday 28 November 2026 — 1:17 PM AEST",
-  "pdf": "reports/daily-lemon-2026-11-28.pdf",
+  "date": "2026-11-29",
+  "timestamp": "Sunday 29 November 2026 — 12:02 PM AEST",
+  "pdf": "reports/daily-lemon-2026-11-29.pdf",
   "stats": {
-    "leads": 9,
+    "leads": 10,
     "priority": 0,
     "trade": 0,
     "urgent": 0
@@ -21,6 +21,81 @@
       "trade_match": false,
       "priority": null,
       "summary": "Australia’s largest data centre waved through enviro approval &nbsp;&nbsp; Energy Source & Distribution",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Construction begins on AI data center for Leipzig University, Germany",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Facility being constructed at Alte Messe",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "The infrastructure layer nobody measures until it fails",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Sponsored: When batteries fail, can data centers contain the fire?",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
       "value": "",
       "status": "ACTIVE"
     },
@@ -83,66 +158,6 @@
       "summary": "Safe, secure, and seamless",
       "value": "",
       "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Nexus DC files to build two data center buildings at site in Hubbard, Texas",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Adds to two other data center buildings it is planning to construct on the site",
-      "value": "",
-      "status": "APPROVED"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Company seeking to develop up to $24bn data center and natural gas power plant at the site",
-      "value": "A$250M",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Vodafone to triple Safaricom’s data center footprint to 35MW",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Telco’s footprint currently totals 9.1MW across six facilities",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Galaxy Digital files for next phase of development at Helios data center campus in Texas",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Company looks to build another building at CoreWeave-leased campus",
-      "value": "",
-      "status": "ACTIVE"
     }
   ],
   "action_items": [
@@ -150,10 +165,10 @@
   ],
   "market_intel": [
     "Australia’s largest data centre waved through enviro approval - Energy Source &  | ACTIVE — Google News",
-    "Built different: Inside TRG’s homegrown data center business | ACTIVE — Data Centre Dynamics",
-    "Datlantis pitches underwater data centers powered by offshore wind | ACTIVE — Data Centre Dynamics",
-    "The silicone advantage: why next-gen data centers need a breathable skin | ACTIVE — Data Centre Dynamics",
-    "Hyperscale data center solutions for confident decommissioning | ACTIVE — Data Centre Dynamics"
+    "Construction begins on AI data center for Leipzig University, Germany | ACTIVE — Data Centre Dynamics",
+    "Sponsored: From pilot to production: Three enterprise AI infrastructure decision | ACTIVE — Data Centre Dynamics",
+    "Federal state of Vienna, Austria, publishes new data center strategy | ACTIVE — Data Centre Dynamics",
+    "The hidden reliability layer in data centers: why physical connections matter mo | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
@@ -169,6 +184,81 @@
         "trade_match": false,
         "priority": null,
         "summary": "Australia’s largest data centre waved through enviro approval &nbsp;&nbsp; Energy Source & Distribution",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Construction begins on AI data center for Leipzig University, Germany",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Facility being constructed at Alte Messe",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "The infrastructure layer nobody measures until it fails",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Sponsored: When batteries fail, can data centers contain the fire?",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
         "value": "",
         "status": "ACTIVE"
       },
@@ -231,66 +321,6 @@
         "summary": "Safe, secure, and seamless",
         "value": "",
         "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Nexus DC files to build two data center buildings at site in Hubbard, Texas",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Adds to two other data center buildings it is planning to construct on the site",
-        "value": "",
-        "status": "APPROVED"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Company seeking to develop up to $24bn data center and natural gas power plant at the site",
-        "value": "A$250M",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Vodafone to triple Safaricom’s data center footprint to 35MW",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Telco’s footprint currently totals 9.1MW across six facilities",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Galaxy Digital files for next phase of development at Helios data center campus in Texas",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Company looks to build another building at CoreWeave-leased campus",
-        "value": "",
-        "status": "ACTIVE"
       }
     ]
   },
@@ -298,6 +328,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-11-29",
+      "file": "reports/daily-lemon-2026-11-29.pdf"
     },
     {
       "date": "2026-11-28",
@@ -410,10 +444,6 @@
     {
       "date": "2026-11-01",
       "file": "reports/daily-lemon-2026-11-01.pdf"
-    },
-    {
-      "date": "2026-10-31",
-      "file": "reports/daily-lemon-2026-10-31.pdf"
     }
   ]
 }
