@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-29",
-  "timestamp": "Sunday 29 November 2026 — 12:02 PM AEST",
-  "pdf": "reports/daily-lemon-2026-11-29.pdf",
+  "date": "2026-11-30",
+  "timestamp": "Monday 30 November 2026 — 12:42 PM AEST",
+  "pdf": "reports/daily-lemon-2026-11-30.pdf",
   "stats": {
-    "leads": 10,
+    "leads": 9,
     "priority": 0,
     "trade": 0,
     "urgent": 0
   },
   "leads": [
     {
-      "source": "Google News",
-      "title": "Australia’s largest data centre waved through enviro approval - Energy Source & Distribution",
-      "agency": "Google News",
+      "source": "Data Centre Dynamics",
+      "title": "CloudPe launches cloud region in Noida, India",
+      "agency": "Data Centre Dynamics",
       "close_date": "",
       "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazFYeTdWMVdhU01qWThmajFDQXBVb0prdW93RUszMEU0RkJ4UllMNGFQRm5RSlVjcXpVM3FwZHk5NENsYTlCel9fcmpZLTBhM3RDa2xsRUVEX1JXTHBnejhVNGJVRFJLOWp2VGRnVkota0ZnLVhHMlJfbmg4MTRpeFJ0Q214VjdKSlIwaA?oc=5",
+      "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
       "state": "AU",
       "region": "General",
       "trade_match": false,
       "priority": null,
-      "summary": "Australia’s largest data centre waved through enviro approval &nbsp;&nbsp; Energy Source & Distribution",
+      "summary": "Hosted in Yotta's data center",
       "value": "",
       "status": "ACTIVE"
     },
@@ -131,32 +131,17 @@
     },
     {
       "source": "Data Centre Dynamics",
-      "title": "The silicone advantage: why next-gen data centers need a breathable skin",
+      "title": "AI data center developer Lian plans $500m IPO in London, UK",
       "agency": "Data Centre Dynamics",
       "close_date": "",
       "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/opinions/the-silicone-advantage-why-next-gen-data-centers-need-a-breathable-skin/",
-      "state": "AU",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "state": "SA",
       "region": "General",
       "trade_match": false,
       "priority": null,
-      "summary": "And how silicone can shield construction schedule from seasonal weather disruptions",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Hyperscale data center solutions for confident decommissioning",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/hyperscale-data-center-solutions-for-confident-decommissioning/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Safe, secure, and seamless",
-      "value": "",
+      "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+      "value": "A$500M",
       "status": "ACTIVE"
     }
   ],
@@ -164,7 +149,7 @@
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "Australia’s largest data centre waved through enviro approval - Energy Source &  | ACTIVE — Google News",
+    "CloudPe launches cloud region in Noida, India | ACTIVE — Data Centre Dynamics",
     "Construction begins on AI data center for Leipzig University, Germany | ACTIVE — Data Centre Dynamics",
     "Sponsored: From pilot to production: Three enterprise AI infrastructure decision | ACTIVE — Data Centre Dynamics",
     "Federal state of Vienna, Austria, publishes new data center strategy | ACTIVE — Data Centre Dynamics",
@@ -173,17 +158,17 @@
   "by_state": {
     "AU": [
       {
-        "source": "Google News",
-        "title": "Australia’s largest data centre waved through enviro approval - Energy Source & Distribution",
-        "agency": "Google News",
+        "source": "Data Centre Dynamics",
+        "title": "CloudPe launches cloud region in Noida, India",
+        "agency": "Data Centre Dynamics",
         "close_date": "",
         "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazFYeTdWMVdhU01qWThmajFDQXBVb0prdW93RUszMEU0RkJ4UllMNGFQRm5RSlVjcXpVM3FwZHk5NENsYTlCel9fcmpZLTBhM3RDa2xsRUVEX1JXTHBnejhVNGJVRFJLOWp2VGRnVkota0ZnLVhHMlJfbmg4MTRpeFJ0Q214VjdKSlIwaA?oc=5",
+        "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
         "state": "AU",
         "region": "General",
         "trade_match": false,
         "priority": null,
-        "summary": "Australia’s largest data centre waved through enviro approval &nbsp;&nbsp; Energy Source & Distribution",
+        "summary": "Hosted in Yotta's data center",
         "value": "",
         "status": "ACTIVE"
       },
@@ -291,35 +276,22 @@
         "summary": "Elsewhere, Russia prepares to send floating data center to the Antarctic",
         "value": "",
         "status": "ACTIVE"
-      },
+      }
+    ],
+    "SA": [
       {
         "source": "Data Centre Dynamics",
-        "title": "The silicone advantage: why next-gen data centers need a breathable skin",
+        "title": "AI data center developer Lian plans $500m IPO in London, UK",
         "agency": "Data Centre Dynamics",
         "close_date": "",
         "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/opinions/the-silicone-advantage-why-next-gen-data-centers-need-a-breathable-skin/",
-        "state": "AU",
+        "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+        "state": "SA",
         "region": "General",
         "trade_match": false,
         "priority": null,
-        "summary": "And how silicone can shield construction schedule from seasonal weather disruptions",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Hyperscale data center solutions for confident decommissioning",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/whitepapers/hyperscale-data-center-solutions-for-confident-decommissioning/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Safe, secure, and seamless",
-        "value": "",
+        "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+        "value": "A$500M",
         "status": "ACTIVE"
       }
     ]
@@ -328,6 +300,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-11-30",
+      "file": "reports/daily-lemon-2026-11-30.pdf"
     },
     {
       "date": "2026-11-29",
@@ -440,10 +416,6 @@
     {
       "date": "2026-11-02",
       "file": "reports/daily-lemon-2026-11-02.pdf"
-    },
-    {
-      "date": "2026-11-01",
-      "file": "reports/daily-lemon-2026-11-01.pdf"
     }
   ]
 }
