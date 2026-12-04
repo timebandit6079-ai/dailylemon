@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "timestamp": "Friday 04 December 2026 — 6:59 AM AEST",
+  "timestamp": "Friday 04 December 2026 — 8:38 PM AEST",
   "pdf": "reports/daily-lemon-2026-12-04.pdf",
   "stats": {
     "leads": 9,
@@ -11,16 +11,31 @@
   "leads": [
     {
       "source": "Google News",
-      "title": "Why Australian Data Centre Boom is Facing Growing Opposition - Construction Review",
+      "title": "AirTrunk plans about US$20 billion for Japan data centre buildout - The Business Times",
       "agency": "Google News",
       "close_date": "",
       "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTJhRkZGYk10VGU1YzlhLTBLT1g4RHBtdGR2VHhQRmhtUEZaaVlyWHhyWU9KSmdWNXlWck9xeExhRjN4NDFoeHRpQ3k1Ni1zUndOS3h3RU50djRuMl9IclpiWEdvWU10dndBNFhTWnFZQ0IyMHdmSEV5ODZKT2FQUElTdXVWWndSVjh3ZmY5T1dLcDBpSkpTUVktYzBuMms?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc05QcjFLd1QwbGN6QWRlcTBXRlBiaUNtcTVOY19JaEJGN29DR2RDQ1h5U056V2tpNDJDLVR6LXlSbE1saFQwUnozeUdCTV9BcnliYkVuZl9EQzBYcnlsaHBncFBVTGZMdk0tUTAzQmNaVFRfVkZhaTZpR2c5TjFMZ090TjI5M2NydDB5UENCUVpLd1ludmE1T0FXYjJ4dnlaZmhrR3dPSDY?oc=5",
       "state": "AU",
       "region": "General",
       "trade_match": false,
       "priority": null,
-      "summary": "Why Australian Data Centre Boom is Facing Growing Opposition &nbsp;&nbsp; Construction Review",
+      "summary": "AirTrunk plans about US$20 billion for Japan data centre buildout &nbsp;&nbsp; The Business Times",
+      "value": "A$20.0B",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Expected to last through to June 30 2027",
       "value": "",
       "status": "ACTIVE"
     },
@@ -116,21 +131,6 @@
     },
     {
       "source": "Data Centre Dynamics",
-      "title": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Set to serve as a live test platform and customer reference site",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
       "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
       "agency": "Data Centre Dynamics",
       "close_date": "",
@@ -149,26 +149,41 @@
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "Why Australian Data Centre Boom is Facing Growing Opposition - Construction Revi | ACTIVE — Google News",
+    "AirTrunk plans about US$20 billion for Japan data centre bui — A$20.0B | ACTIVE | Google News",
+    "Sweden's grid operator pauses large load connection decisions as data center dem | ACTIVE — Data Centre Dynamics",
     "Munters acquires chiller optimization software provider Exergenics | ACTIVE — Data Centre Dynamics",
     "Sponsored: Cooling strategies for next-generation data centers | ACTIVE — Data Centre Dynamics",
-    "Mitsubishi Chemical invests in data center cooling firm ZutaCore | ACTIVE — Data Centre Dynamics",
-    "Liteon and MaiaEdge offer micro data center and connectivity solution for infere | ACTIVE — Data Centre Dynamics"
+    "Mitsubishi Chemical invests in data center cooling firm ZutaCore | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
       {
         "source": "Google News",
-        "title": "Why Australian Data Centre Boom is Facing Growing Opposition - Construction Review",
+        "title": "AirTrunk plans about US$20 billion for Japan data centre buildout - The Business Times",
         "agency": "Google News",
         "close_date": "",
         "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTJhRkZGYk10VGU1YzlhLTBLT1g4RHBtdGR2VHhQRmhtUEZaaVlyWHhyWU9KSmdWNXlWck9xeExhRjN4NDFoeHRpQ3k1Ni1zUndOS3h3RU50djRuMl9IclpiWEdvWU10dndBNFhTWnFZQ0IyMHdmSEV5ODZKT2FQUElTdXVWWndSVjh3ZmY5T1dLcDBpSkpTUVktYzBuMms?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc05QcjFLd1QwbGN6QWRlcTBXRlBiaUNtcTVOY19JaEJGN29DR2RDQ1h5U056V2tpNDJDLVR6LXlSbE1saFQwUnozeUdCTV9BcnliYkVuZl9EQzBYcnlsaHBncFBVTGZMdk0tUTAzQmNaVFRfVkZhaTZpR2c5TjFMZ090TjI5M2NydDB5UENCUVpLd1ludmE1T0FXYjJ4dnlaZmhrR3dPSDY?oc=5",
         "state": "AU",
         "region": "General",
         "trade_match": false,
         "priority": null,
-        "summary": "Why Australian Data Centre Boom is Facing Growing Opposition &nbsp;&nbsp; Construction Review",
+        "summary": "AirTrunk plans about US$20 billion for Japan data centre buildout &nbsp;&nbsp; The Business Times",
+        "value": "A$20.0B",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Expected to last through to June 30 2027",
         "value": "",
         "status": "ACTIVE"
       },
@@ -259,21 +274,6 @@
         "trade_match": false,
         "priority": null,
         "summary": "A layered approach to safeguarding data center uptime, compliance, and critical assets, from the perimeter to the rack",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Set to serve as a live test platform and customer reference site",
         "value": "",
         "status": "ACTIVE"
       }
