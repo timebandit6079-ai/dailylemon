@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "timestamp": "Sunday 06 December 2026 — 12:19 PM AEST",
-  "pdf": "reports/daily-lemon-2026-12-06.pdf",
+  "date": "2026-12-07",
+  "timestamp": "Monday 07 December 2026 — 12:31 PM AEST",
+  "pdf": "reports/daily-lemon-2026-12-07.pdf",
   "stats": {
     "leads": 9,
     "priority": 0,
@@ -10,18 +10,18 @@
   },
   "leads": [
     {
-      "source": "Google News",
-      "title": "AirTrunk plans about US$20 billion for Japan data centre build-out - The Business Times",
-      "agency": "Google News",
+      "source": "Data Centre Dynamics",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "agency": "Data Centre Dynamics",
       "close_date": "",
       "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxjVmhrSGg5Vi15a1lZMWo5LXZJVW9QU1p2UHVpaTVFR2JwT1o3X0djaU91SzN1RWdQS21YdDdkNFJiYldxQkZ3WFNLc1N6TWVHNUJrblRnT21XMWZQLVlWTDFmYWRpaWo4cF9jNDJjbVdFUURKamM3d2g3RllPSzI1NFh0aW10MXk5aWZYRTRldWVQcVFHSmZYYWdocy11T2hiRENHZEVVUGY3?oc=5",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
       "state": "AU",
       "region": "General",
       "trade_match": false,
       "priority": null,
-      "summary": "AirTrunk plans about US$20 billion for Japan data centre build-out &nbsp;&nbsp; The Business Times",
-      "value": "A$20.0B",
+      "summary": "An immense energy challenge",
+      "value": "",
       "status": "ACTIVE"
     },
     {
@@ -149,7 +149,7 @@
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "AirTrunk plans about US$20 billion for Japan data centre bui — A$20.0B | ACTIVE | Google News",
+    "Why every CFO in the data center industry is suddenly worried about energy | ACTIVE — Data Centre Dynamics",
     "Sponsored: Thermal triage: Not every watt needs intensive care | ACTIVE — Data Centre Dynamics",
     "Nocera partners with GetWorks & Archi Home to deploy containerized data centers  | ACTIVE — Data Centre Dynamics",
     "Sponsored: The progression of power | ACTIVE — Data Centre Dynamics",
@@ -158,18 +158,18 @@
   "by_state": {
     "AU": [
       {
-        "source": "Google News",
-        "title": "AirTrunk plans about US$20 billion for Japan data centre build-out - The Business Times",
-        "agency": "Google News",
+        "source": "Data Centre Dynamics",
+        "title": "Why every CFO in the data center industry is suddenly worried about energy",
+        "agency": "Data Centre Dynamics",
         "close_date": "",
         "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxjVmhrSGg5Vi15a1lZMWo5LXZJVW9QU1p2UHVpaTVFR2JwT1o3X0djaU91SzN1RWdQS21YdDdkNFJiYldxQkZ3WFNLc1N6TWVHNUJrblRnT21XMWZQLVlWTDFmYWRpaWo4cF9jNDJjbVdFUURKamM3d2g3RllPSzI1NFh0aW10MXk5aWZYRTRldWVQcVFHSmZYYWdocy11T2hiRENHZEVVUGY3?oc=5",
+        "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
         "state": "AU",
         "region": "General",
         "trade_match": false,
         "priority": null,
-        "summary": "AirTrunk plans about US$20 billion for Japan data centre build-out &nbsp;&nbsp; The Business Times",
-        "value": "A$20.0B",
+        "summary": "An immense energy challenge",
+        "value": "",
         "status": "ACTIVE"
       },
       {
@@ -300,6 +300,10 @@
       "file": "reports/daily-lemon-TEST.pdf"
     },
     {
+      "date": "2026-12-07",
+      "file": "reports/daily-lemon-2026-12-07.pdf"
+    },
+    {
       "date": "2026-12-06",
       "file": "reports/daily-lemon-2026-12-06.pdf"
     },
@@ -410,10 +414,6 @@
     {
       "date": "2026-11-08",
       "file": "reports/daily-lemon-2026-11-08.pdf"
-    },
-    {
-      "date": "2026-11-07",
-      "file": "reports/daily-lemon-2026-11-07.pdf"
     }
   ]
 }
