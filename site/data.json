@@ -1,14 +1,29 @@
 {
-  "date": "2026-12-13",
-  "timestamp": "Sunday 13 December 2026 — 7:05 PM AEST",
-  "pdf": "reports/daily-lemon-2026-12-13.pdf",
+  "date": "2026-12-14",
+  "timestamp": "Monday 14 December 2026 — 7:29 PM AEST",
+  "pdf": "reports/daily-lemon-2026-12-14.pdf",
   "stats": {
-    "leads": 9,
+    "leads": 2,
     "priority": 0,
     "trade": 0,
     "urgent": 0
   },
   "leads": [
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Sponsored: Have you considered a microgrid strategy to address power constraints?",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/have-you-considered-a-microgrid-strategy-to-address-power-constraints/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Power is becoming a pace-setting factor for AI adoption. Microgrids could help data centers unlock capacity and accelerate time-to-power",
+      "value": "",
+      "status": "ACTIVE"
+    },
     {
       "source": "Data Centre Dynamics",
       "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
@@ -23,140 +38,32 @@
       "summary": "Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated",
       "value": "",
       "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Sea gets approval for 40MW data center in Singapore",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Will be located in Jurong Island Data Center Park",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Data center project in Reșița, Romania, canceled",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Disqualifies 18 proposed projects as part of data center audit",
-      "value": "",
-      "status": "ANNOUNCED"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Aussie operator looking around for potential buyer or investor",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "RDHx solutions offer a flexible, scalable cooling approach for high-performance computing (HPC) and AI workloads in both existing and new data centers",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Digital Realty breaks ground on Cyberjaya data center",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "KUL12 to add 14MW of capacity",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
-      "value": "",
-      "status": "ACTIVE"
     }
   ],
   "action_items": [
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "Sponsored: The cooling question is settled: Five predictions for AI data centers | ACTIVE — Data Centre Dynamics",
-    "Sea gets approval for 40MW data center in Singapore | ACTIVE — Data Centre Dynamics",
-    "Data center project in Reșița, Romania, canceled | ACTIVE — Data Centre Dynamics",
-    "CoreWeave plans 192.5MW data center in Indiantown, Florida | ACTIVE — Data Centre Dynamics",
-    "ERCOT projects Texas power demand could double by 2032, driven by data centers | ANNOUNCED — Data Centre Dynamics"
+    "Sponsored: Have you considered a microgrid strategy to address power constraints | ACTIVE — Data Centre Dynamics",
+    "Sponsored: The cooling question is settled: Five predictions for AI data centers | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Sponsored: Have you considered a microgrid strategy to address power constraints?",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/marketwatch/have-you-considered-a-microgrid-strategy-to-address-power-constraints/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Power is becoming a pace-setting factor for AI adoption. Microgrids could help data centers unlock capacity and accelerate time-to-power",
+        "value": "",
+        "status": "ACTIVE"
+      },
       {
         "source": "Data Centre Dynamics",
         "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
@@ -171,126 +78,6 @@
         "summary": "Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated",
         "value": "",
         "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Sea gets approval for 40MW data center in Singapore",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Will be located in Jurong Island Data Center Park",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Data center project in Reșița, Romania, canceled",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Disqualifies 18 proposed projects as part of data center audit",
-        "value": "",
-        "status": "ANNOUNCED"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Aussie operator looking around for potential buyer or investor",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "RDHx solutions offer a flexible, scalable cooling approach for high-performance computing (HPC) and AI workloads in both existing and new data centers",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Digital Realty breaks ground on Cyberjaya data center",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "KUL12 to add 14MW of capacity",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
-        "value": "",
-        "status": "ACTIVE"
       }
     ]
   },
@@ -298,6 +85,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "reports/daily-lemon-2026-12-14.pdf"
     },
     {
       "date": "2026-12-13",
@@ -410,10 +201,6 @@
     {
       "date": "2026-11-15",
       "file": "reports/daily-lemon-2026-11-15.pdf"
-    },
-    {
-      "date": "2026-11-14",
-      "file": "reports/daily-lemon-2026-11-14.pdf"
     }
   ]
 }
