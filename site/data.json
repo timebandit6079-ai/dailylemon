@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "timestamp": "Saturday 19 December 2026 — 10:27 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-19.pdf",
+  "date": "2026-12-20",
+  "timestamp": "Sunday 20 December 2026 — 9:51 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-20.pdf",
   "stats": {
     "leads": 12,
     "priority": 0,
@@ -36,6 +36,21 @@
       "trade_match": false,
       "priority": null,
       "summary": "Inside AirTrunk's 650MW Deal with European Energy Australia &nbsp;&nbsp; Data Centre Magazine",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Sponsored: Rethinking the inner workings of the data center",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands",
       "value": "",
       "status": "ACTIVE"
     },
@@ -173,21 +188,6 @@
       "summary": "Expects to undertake the studies from April to October next year",
       "value": "",
       "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Flatpack data centers can be built quickly, but running them well is harder",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/opinions/flatpack-data-centers-can-be-built-quickly-but-running-them-well-is-harder/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Constructing these data centers is only half the job",
-      "value": "",
-      "status": "ACTIVE"
     }
   ],
   "action_items": [
@@ -196,9 +196,9 @@
   "market_intel": [
     "The private jets, Monaco jaunts and huge chips bill behind rise and fall of Firm | ACTIVE — Google News",
     "Inside AirTrunk's 650MW Deal with European Energy Australia - Data Centre Magazi | ACTIVE — Google News",
+    "Sponsored: Rethinking the inner workings of the data center | ACTIVE — Data Centre Dynamics",
     "Indonesia's MettaDC partners with local real estate firm for two data center pro | ACTIVE — Data Centre Dynamics",
-    "Gov't data centers launch in India and South Korea | ACTIVE — Data Centre Dynamics",
-    "Iren launches cloud service in Canada | ACTIVE — Data Centre Dynamics"
+    "Gov't data centers launch in India and South Korea | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
@@ -229,6 +229,21 @@
         "trade_match": false,
         "priority": null,
         "summary": "Inside AirTrunk's 650MW Deal with European Energy Australia &nbsp;&nbsp; Data Centre Magazine",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Sponsored: Rethinking the inner workings of the data center",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands",
         "value": "",
         "status": "ACTIVE"
       },
@@ -366,21 +381,6 @@
         "summary": "Expects to undertake the studies from April to October next year",
         "value": "",
         "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Flatpack data centers can be built quickly, but running them well is harder",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/opinions/flatpack-data-centers-can-be-built-quickly-but-running-them-well-is-harder/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Constructing these data centers is only half the job",
-        "value": "",
-        "status": "ACTIVE"
       }
     ]
   },
@@ -388,6 +388,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "reports/daily-lemon-2026-12-20.pdf"
     },
     {
       "date": "2026-12-19",
@@ -500,10 +504,6 @@
     {
       "date": "2026-11-20",
       "file": "reports/daily-lemon-2026-11-20.pdf"
-    },
-    {
-      "date": "2026-11-19",
-      "file": "reports/daily-lemon-2026-11-19.pdf"
     }
   ]
 }
