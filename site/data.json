@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-24",
-  "timestamp": "Thursday 24 December 2026 — 11:26 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-24.pdf",
+  "date": "2026-12-25",
+  "timestamp": "Friday 25 December 2026 — 11:20 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-25.pdf",
   "stats": {
-    "leads": 10,
+    "leads": 12,
     "priority": 0,
     "trade": 0,
     "urgent": 0
@@ -21,6 +21,81 @@
       "trade_match": false,
       "priority": null,
       "summary": "Aus controversy over data centre boom &nbsp;&nbsp; Real Estate",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Google News",
+      "title": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition - Construction Review",
+      "agency": "Google News",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGJiWlVMaUxVc3NBSEc1eWtmekdsYnRsT3c5V1UwU3JocGpmX0ZmZWl6anoyMmRDenhVa3VtakdCX1J3NUZBVXA5S1hwZWgtSXVrUXZPZ1Y5dTF3REk1WEZuemMwTUdvLThRTkRaeDk5UGxrOWJHNDRHOWd2RmIzRWVuMG5GbXp2QzJiYWNDcDhuVDFNT0xuWUlybkpvZ3lsVWowUmVVQXNzS1R0VlU2ZXE3VTQ4eTlKdXo2REVkU2d3Q2J3enVOZFBIajk?oc=5",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition &nbsp;&nbsp; Construction Review",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Company continues string of compute deals since Latitude acquisition",
+      "value": "A$140M",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Out now: The End of Year Supplement 2026",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Reflecting on a tumultuous 12 months for the data center sector",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Sponsored: Data center safety: AI infrastructure risks",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Explore how interconnected electrical, cooling, fire and cybersecurity risks are reshaping AI data center safety",
       "value": "",
       "status": "ACTIVE"
     },
@@ -100,63 +175,18 @@
       "status": "ACTIVE"
     },
     {
-      "source": "Data Centre Dynamics",
-      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
-      "agency": "Data Centre Dynamics",
+      "source": "Google News",
+      "title": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre - Mingtiandi",
+      "agency": "Google News",
       "close_date": "",
       "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
-      "state": "AU",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVY1c0x3NHJ1czZpUVNlSEctSUpybFhKcjQ2VU00X3psY3IxT3pBZGxBbDFiWVk1dFpBLUw0dDhhRUNRcjNiYUFNUDgzYmlLWVNLajNWMENVRlBiNnBkdHBvdFhkTWpzQzZUeWtKQjRQd2hDbDJHaUYya2ZWWnNuU3pZZndLdnhIcHRuLXoyVnh5YThQak5MdXhpa1Nad0tyRTZCeloyLUJNOFV4VThwMGJ3WURrdw?oc=5",
+      "state": "NSW",
       "region": "General",
       "trade_match": false,
       "priority": null,
-      "summary": "First data center outside of Utah",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Unveils new strategy to meet surging demand",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
-      "state": "WA",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "First phase of the project will have a capacity of 135MW",
-      "value": "",
+      "summary": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre &nbsp;&nbsp; Mingtiandi",
+      "value": "A$2.4B",
       "status": "ACTIVE"
     }
   ],
@@ -165,10 +195,10 @@
   ],
   "market_intel": [
     "Aus controversy over data centre boom - Real Estate | ACTIVE — Google News",
-    "The 100-hour threshold | ACTIVE — Data Centre Dynamics",
-    "Sponsored: Why investors are rethinking data center deals – and what they want t | ACTIVE — Data Centre Dynamics",
-    "Data center contractors aren’t short on work, they’re short on visibility | ACTIVE — Data Centre Dynamics",
-    "Humain signs deals for AI data center power infrastructure | ACTIVE — Data Centre Dynamics"
+    "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Commu | ACTIVE — Google News",
+    "Megaport in talks to supply $140m worth of AI infrastructure — A$140M | ACTIVE | Data Centre Dynamics",
+    "Out now: The End of Year Supplement 2026 | ACTIVE — Data Centre Dynamics",
+    "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center de | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
@@ -184,6 +214,81 @@
         "trade_match": false,
         "priority": null,
         "summary": "Aus controversy over data centre boom &nbsp;&nbsp; Real Estate",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Google News",
+        "title": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition - Construction Review",
+        "agency": "Google News",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGJiWlVMaUxVc3NBSEc1eWtmekdsYnRsT3c5V1UwU3JocGpmX0ZmZWl6anoyMmRDenhVa3VtakdCX1J3NUZBVXA5S1hwZWgtSXVrUXZPZ1Y5dTF3REk1WEZuemMwTUdvLThRTkRaeDk5UGxrOWJHNDRHOWd2RmIzRWVuMG5GbXp2QzJiYWNDcDhuVDFNT0xuWUlybkpvZ3lsVWowUmVVQXNzS1R0VlU2ZXE3VTQ4eTlKdXo2REVkU2d3Q2J3enVOZFBIajk?oc=5",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition &nbsp;&nbsp; Construction Review",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Company continues string of compute deals since Latitude acquisition",
+        "value": "A$140M",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Out now: The End of Year Supplement 2026",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Reflecting on a tumultuous 12 months for the data center sector",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Sponsored: Data center safety: AI infrastructure risks",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Explore how interconnected electrical, cooling, fire and cybersecurity risks are reshaping AI data center safety",
         "value": "",
         "status": "ACTIVE"
       },
@@ -261,67 +366,22 @@
         "summary": "Will spend up to $6.1bn on the project",
         "value": "",
         "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "eBay plans 24.9MW data center in Carson City, Nevada",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "First data center outside of Utah",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Unveils new strategy to meet surging demand",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
-        "value": "",
-        "status": "ACTIVE"
       }
     ],
-    "WA": [
+    "NSW": [
       {
-        "source": "Data Centre Dynamics",
-        "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
-        "agency": "Data Centre Dynamics",
+        "source": "Google News",
+        "title": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre - Mingtiandi",
+        "agency": "Google News",
         "close_date": "",
         "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
-        "state": "WA",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVY1c0x3NHJ1czZpUVNlSEctSUpybFhKcjQ2VU00X3psY3IxT3pBZGxBbDFiWVk1dFpBLUw0dDhhRUNRcjNiYUFNUDgzYmlLWVNLajNWMENVRlBiNnBkdHBvdFhkTWpzQzZUeWtKQjRQd2hDbDJHaUYya2ZWWnNuU3pZZndLdnhIcHRuLXoyVnh5YThQak5MdXhpa1Nad0tyRTZCeloyLUJNOFV4VThwMGJ3WURrdw?oc=5",
+        "state": "NSW",
         "region": "General",
         "trade_match": false,
         "priority": null,
-        "summary": "First phase of the project will have a capacity of 135MW",
-        "value": "",
+        "summary": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre &nbsp;&nbsp; Mingtiandi",
+        "value": "A$2.4B",
         "status": "ACTIVE"
       }
     ]
@@ -330,6 +390,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "file": "reports/daily-lemon-2026-12-25.pdf"
     },
     {
       "date": "2026-12-24",
@@ -442,10 +506,6 @@
     {
       "date": "2026-11-25",
       "file": "reports/daily-lemon-2026-11-25.pdf"
-    },
-    {
-      "date": "2026-11-24",
-      "file": "reports/daily-lemon-2026-11-24.pdf"
     }
   ]
 }
