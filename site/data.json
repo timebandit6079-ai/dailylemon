@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "timestamp": "Friday 25 December 2026 — 11:20 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-25.pdf",
+  "date": "2026-12-26",
+  "timestamp": "Saturday 26 December 2026 — 11:08 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-26.pdf",
   "stats": {
     "leads": 12,
     "priority": 0,
@@ -392,6 +392,10 @@
       "file": "reports/daily-lemon-TEST.pdf"
     },
     {
+      "date": "2026-12-26",
+      "file": "reports/daily-lemon-2026-12-26.pdf"
+    },
+    {
       "date": "2026-12-25",
       "file": "reports/daily-lemon-2026-12-25.pdf"
     },
@@ -502,10 +506,6 @@
     {
       "date": "2026-11-26",
       "file": "reports/daily-lemon-2026-11-26.pdf"
-    },
-    {
-      "date": "2026-11-25",
-      "file": "reports/daily-lemon-2026-11-25.pdf"
     }
   ]
 }
