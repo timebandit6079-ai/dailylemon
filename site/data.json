@@ -1,29 +1,14 @@
 {
-  "date": "2026-12-26",
-  "timestamp": "Saturday 26 December 2026 — 11:08 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-26.pdf",
+  "date": "2026-12-27",
+  "timestamp": "Sunday 27 December 2026 — 10:42 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-27.pdf",
   "stats": {
-    "leads": 12,
+    "leads": 3,
     "priority": 0,
     "trade": 0,
     "urgent": 0
   },
   "leads": [
-    {
-      "source": "Google News",
-      "title": "Aus controversy over data centre boom - Real Estate",
-      "agency": "Google News",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2dWM4Vl9BLVVOa1ZVNF9vbVNwQm9vY1ZmcUQ2MWI4YVdSSFBhaG1WeTd1MnN6cVNPMHVFdHV2MVVyWDVZZ2sxeHlEbjZiZENDbFVqdC1Ba0daYmszeFhVVC1rYmhiTElfWUlNQkp5eHZpcHNBQTVwOUJUVFR2UQ?oc=5",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Aus controversy over data centre boom &nbsp;&nbsp; Real Estate",
-      "value": "",
-      "status": "ACTIVE"
-    },
     {
       "source": "Google News",
       "title": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition - Construction Review",
@@ -55,126 +40,6 @@
       "status": "ACTIVE"
     },
     {
-      "source": "Data Centre Dynamics",
-      "title": "Out now: The End of Year Supplement 2026",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Reflecting on a tumultuous 12 months for the data center sector",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Sponsored: Data center safety: AI infrastructure risks",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Explore how interconnected electrical, cooling, fire and cybersecurity risks are reshaping AI data center safety",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "The 100-hour threshold",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Data center contractors aren’t short on work, they’re short on visibility",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Humain signs deals for AI data center power infrastructure",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Will spend up to $6.1bn on the project",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
       "source": "Google News",
       "title": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre - Mingtiandi",
       "agency": "Google News",
@@ -194,29 +59,12 @@
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "Aus controversy over data centre boom - Real Estate | ACTIVE — Google News",
     "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Commu | ACTIVE — Google News",
     "Megaport in talks to supply $140m worth of AI infrastructure — A$140M | ACTIVE | Data Centre Dynamics",
-    "Out now: The End of Year Supplement 2026 | ACTIVE — Data Centre Dynamics",
-    "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center de | ACTIVE — Data Centre Dynamics"
+    "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Ce — A$2.4B | ACTIVE | Google News"
   ],
   "by_state": {
     "AU": [
-      {
-        "source": "Google News",
-        "title": "Aus controversy over data centre boom - Real Estate",
-        "agency": "Google News",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2dWM4Vl9BLVVOa1ZVNF9vbVNwQm9vY1ZmcUQ2MWI4YVdSSFBhaG1WeTd1MnN6cVNPMHVFdHV2MVVyWDVZZ2sxeHlEbjZiZENDbFVqdC1Ba0daYmszeFhVVC1rYmhiTElfWUlNQkp5eHZpcHNBQTVwOUJUVFR2UQ?oc=5",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Aus controversy over data centre boom &nbsp;&nbsp; Real Estate",
-        "value": "",
-        "status": "ACTIVE"
-      },
       {
         "source": "Google News",
         "title": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition - Construction Review",
@@ -246,126 +94,6 @@
         "summary": "Company continues string of compute deals since Latitude acquisition",
         "value": "A$140M",
         "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Out now: The End of Year Supplement 2026",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Reflecting on a tumultuous 12 months for the data center sector",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Sponsored: Data center safety: AI infrastructure risks",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Explore how interconnected electrical, cooling, fire and cybersecurity risks are reshaping AI data center safety",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "The 100-hour threshold",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Data center contractors aren’t short on work, they’re short on visibility",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Humain signs deals for AI data center power infrastructure",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Will spend up to $6.1bn on the project",
-        "value": "",
-        "status": "ACTIVE"
       }
     ],
     "NSW": [
@@ -390,6 +118,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-27",
+      "file": "reports/daily-lemon-2026-12-27.pdf"
     },
     {
       "date": "2026-12-26",
@@ -502,10 +234,6 @@
     {
       "date": "2026-11-27",
       "file": "reports/daily-lemon-2026-11-27.pdf"
-    },
-    {
-      "date": "2026-11-26",
-      "file": "reports/daily-lemon-2026-11-26.pdf"
     }
   ]
 }
