@@ -1,123 +1,29 @@
 {
-  "date": "2026-12-27",
-  "timestamp": "Sunday 27 December 2026 — 10:42 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-27.pdf",
+  "date": "2026-12-28",
+  "timestamp": "Monday 28 December 2026 — 11:02 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-28.pdf",
   "stats": {
-    "leads": 3,
+    "leads": 0,
     "priority": 0,
     "trade": 0,
     "urgent": 0
   },
-  "leads": [
-    {
-      "source": "Google News",
-      "title": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition - Construction Review",
-      "agency": "Google News",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGJiWlVMaUxVc3NBSEc1eWtmekdsYnRsT3c5V1UwU3JocGpmX0ZmZWl6anoyMmRDenhVa3VtakdCX1J3NUZBVXA5S1hwZWgtSXVrUXZPZ1Y5dTF3REk1WEZuemMwTUdvLThRTkRaeDk5UGxrOWJHNDRHOWd2RmIzRWVuMG5GbXp2QzJiYWNDcDhuVDFNT0xuWUlybkpvZ3lsVWowUmVVQXNzS1R0VlU2ZXE3VTQ4eTlKdXo2REVkU2d3Q2J3enVOZFBIajk?oc=5",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition &nbsp;&nbsp; Construction Review",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Company continues string of compute deals since Latitude acquisition",
-      "value": "A$140M",
-      "status": "ACTIVE"
-    },
-    {
-      "source": "Google News",
-      "title": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre - Mingtiandi",
-      "agency": "Google News",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVY1c0x3NHJ1czZpUVNlSEctSUpybFhKcjQ2VU00X3psY3IxT3pBZGxBbDFiWVk1dFpBLUw0dDhhRUNRcjNiYUFNUDgzYmlLWVNLajNWMENVRlBiNnBkdHBvdFhkTWpzQzZUeWtKQjRQd2hDbDJHaUYya2ZWWnNuU3pZZndLdnhIcHRuLXoyVnh5YThQak5MdXhpa1Nad0tyRTZCeloyLUJNOFV4VThwMGJ3WURrdw?oc=5",
-      "state": "NSW",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre &nbsp;&nbsp; Mingtiandi",
-      "value": "A$2.4B",
-      "status": "ACTIVE"
-    }
-  ],
+  "leads": [],
   "action_items": [
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Commu | ACTIVE — Google News",
-    "Megaport in talks to supply $140m worth of AI infrastructure — A$140M | ACTIVE | Data Centre Dynamics",
-    "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Ce — A$2.4B | ACTIVE | Google News"
+    "No new data centre leads found today — check manually at AusTender, QTenders, EstimateOne."
   ],
-  "by_state": {
-    "AU": [
-      {
-        "source": "Google News",
-        "title": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition - Construction Review",
-        "agency": "Google News",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGJiWlVMaUxVc3NBSEc1eWtmekdsYnRsT3c5V1UwU3JocGpmX0ZmZWl6anoyMmRDenhVa3VtakdCX1J3NUZBVXA5S1hwZWgtSXVrUXZPZ1Y5dTF3REk1WEZuemMwTUdvLThRTkRaeDk5UGxrOWJHNDRHOWd2RmIzRWVuMG5GbXp2QzJiYWNDcDhuVDFNT0xuWUlybkpvZ3lsVWowUmVVQXNzS1R0VlU2ZXE3VTQ4eTlKdXo2REVkU2d3Q2J3enVOZFBIajk?oc=5",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Quantum DC Pauses 1,200MW Tungkillo Data Centre Project in Australia After Community Opposition &nbsp;&nbsp; Construction Review",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Company continues string of compute deals since Latitude acquisition",
-        "value": "A$140M",
-        "status": "ACTIVE"
-      }
-    ],
-    "NSW": [
-      {
-        "source": "Google News",
-        "title": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre - Mingtiandi",
-        "agency": "Google News",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVY1c0x3NHJ1czZpUVNlSEctSUpybFhKcjQ2VU00X3psY3IxT3pBZGxBbDFiWVk1dFpBLUw0dDhhRUNRcjNiYUFNUDgzYmlLWVNLajNWMENVRlBiNnBkdHBvdFhkTWpzQzZUeWtKQjRQd2hDbDJHaUYya2ZWWnNuU3pZZndLdnhIcHRuLXoyVnh5YThQak5MdXhpa1Nad0tyRTZCeloyLUJNOFV4VThwMGJ3WURrdw?oc=5",
-        "state": "NSW",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre &nbsp;&nbsp; Mingtiandi",
-        "value": "A$2.4B",
-        "status": "ACTIVE"
-      }
-    ]
-  },
+  "by_state": {},
   "archive": [
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-28",
+      "file": "reports/daily-lemon-2026-12-28.pdf"
     },
     {
       "date": "2026-12-27",
@@ -230,10 +136,6 @@
     {
       "date": "2026-11-28",
       "file": "reports/daily-lemon-2026-11-28.pdf"
-    },
-    {
-      "date": "2026-11-27",
-      "file": "reports/daily-lemon-2026-11-27.pdf"
     }
   ]
 }
