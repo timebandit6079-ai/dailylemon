@@ -1,25 +1,94 @@
 {
-  "date": "2026-12-28",
-  "timestamp": "Monday 28 December 2026 — 11:02 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-28.pdf",
+  "date": "2026-12-29",
+  "timestamp": "Tuesday 29 December 2026 — 1:41 PM AEST",
+  "pdf": "reports/daily-lemon-2026-12-29.pdf",
   "stats": {
-    "leads": 0,
+    "leads": 2,
     "priority": 0,
     "trade": 0,
     "urgent": 0
   },
-  "leads": [],
+  "leads": [
+    {
+      "source": "Google News",
+      "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control - The Star",
+      "agency": "Google News",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU3VaX2ZtbFh3cEJIMC1mcUt3VVNKcHRXdzhoNjdxMzRRRHJtX3lpaVY4bm54MUFiT3AzMGpab01kVXVNdmxyRmRRWXdpenA1SERLQ19MYzdUallSYW5RekR4QmcxOFFqcWp0RVoyTTQxcXpPQktlV3E1ZWVWaXFwVUs5TTd2aXNBT3dJSUJOWUlVQmpfRW82SmpLT0NrQXNDZkJTa19Tcl9vcUJhQjFWeFdRbjZQOFpNR2ZxQU9CUFFzeHpMcEN2amVFeW9pUXVDV3RfM1dOZU9KZ1A3SGsw?oc=5",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control &nbsp;&nbsp; The Star",
+      "value": "",
+      "status": "ACTIVE"
+    },
+    {
+      "source": "Data Centre Dynamics",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "value": "",
+      "status": "ACTIVE"
+    }
+  ],
   "action_items": [
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "No new data centre leads found today — check manually at AusTender, QTenders, EstimateOne."
+    "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up | ACTIVE — Google News",
+    "Gas turbines as prime power: what changes when the on-site plant is the utility | ACTIVE — Data Centre Dynamics"
   ],
-  "by_state": {},
+  "by_state": {
+    "AU": [
+      {
+        "source": "Google News",
+        "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control - The Star",
+        "agency": "Google News",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU3VaX2ZtbFh3cEJIMC1mcUt3VVNKcHRXdzhoNjdxMzRRRHJtX3lpaVY4bm54MUFiT3AzMGpab01kVXVNdmxyRmRRWXdpenA1SERLQ19MYzdUallSYW5RekR4QmcxOFFqcWp0RVoyTTQxcXpPQktlV3E1ZWVWaXFwVUs5TTd2aXNBT3dJSUJOWUlVQmpfRW82SmpLT0NrQXNDZkJTa19Tcl9vcUJhQjFWeFdRbjZQOFpNR2ZxQU9CUFFzeHpMcEN2amVFeW9pUXVDV3RfM1dOZU9KZ1A3SGsw?oc=5",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control &nbsp;&nbsp; The Star",
+        "value": "",
+        "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+        "value": "",
+        "status": "ACTIVE"
+      }
+    ]
+  },
   "archive": [
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "file": "reports/daily-lemon-2026-12-29.pdf"
     },
     {
       "date": "2026-12-28",
@@ -132,10 +201,6 @@
     {
       "date": "2026-11-29",
       "file": "reports/daily-lemon-2026-11-29.pdf"
-    },
-    {
-      "date": "2026-11-28",
-      "file": "reports/daily-lemon-2026-11-28.pdf"
     }
   ]
 }
