@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
-  "timestamp": "Tuesday 29 December 2026 — 1:41 PM AEST",
-  "pdf": "reports/daily-lemon-2026-12-29.pdf",
+  "date": "2026-12-30",
+  "timestamp": "Wednesday 30 December 2026 — 11:52 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-30.pdf",
   "stats": {
-    "leads": 2,
+    "leads": 3,
     "priority": 0,
     "trade": 0,
     "urgent": 0
@@ -26,6 +26,21 @@
     },
     {
       "source": "Data Centre Dynamics",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "agency": "Data Centre Dynamics",
+      "close_date": "",
+      "urgency": "",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "state": "AU",
+      "region": "General",
+      "trade_match": false,
+      "priority": null,
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "value": "",
+      "status": "ANNOUNCED"
+    },
+    {
+      "source": "Data Centre Dynamics",
       "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
       "agency": "Data Centre Dynamics",
       "close_date": "",
@@ -45,6 +60,7 @@
   ],
   "market_intel": [
     "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up | ACTIVE — Google News",
+    "Cybastion inks MoU with Endeavor Energy on power and data center projects in Afr | ANNOUNCED — Data Centre Dynamics",
     "Gas turbines as prime power: what changes when the on-site plant is the utility | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
@@ -63,6 +79,21 @@
         "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control &nbsp;&nbsp; The Star",
         "value": "",
         "status": "ACTIVE"
+      },
+      {
+        "source": "Data Centre Dynamics",
+        "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+        "agency": "Data Centre Dynamics",
+        "close_date": "",
+        "urgency": "",
+        "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+        "state": "AU",
+        "region": "General",
+        "trade_match": false,
+        "priority": null,
+        "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+        "value": "",
+        "status": "ANNOUNCED"
       },
       {
         "source": "Data Centre Dynamics",
@@ -85,6 +116,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "file": "reports/daily-lemon-2026-12-30.pdf"
     },
     {
       "date": "2026-12-29",
@@ -197,10 +232,6 @@
     {
       "date": "2026-11-30",
       "file": "reports/daily-lemon-2026-11-30.pdf"
-    },
-    {
-      "date": "2026-11-29",
-      "file": "reports/daily-lemon-2026-11-29.pdf"
     }
   ]
 }
