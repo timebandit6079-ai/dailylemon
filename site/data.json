@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
-  "timestamp": "Wednesday 30 December 2026 — 11:52 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-30.pdf",
+  "date": "2026-12-31",
+  "timestamp": "Thursday 31 December 2026 — 11:41 AM AEST",
+  "pdf": "reports/daily-lemon-2026-12-31.pdf",
   "stats": {
-    "leads": 3,
+    "leads": 2,
     "priority": 0,
     "trade": 0,
     "urgent": 0
@@ -38,21 +38,6 @@
       "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
       "value": "",
       "status": "ANNOUNCED"
-    },
-    {
-      "source": "Data Centre Dynamics",
-      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
-      "agency": "Data Centre Dynamics",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
-      "value": "",
-      "status": "ACTIVE"
     }
   ],
   "action_items": [
@@ -60,8 +45,7 @@
   ],
   "market_intel": [
     "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up | ACTIVE — Google News",
-    "Cybastion inks MoU with Endeavor Energy on power and data center projects in Afr | ANNOUNCED — Data Centre Dynamics",
-    "Gas turbines as prime power: what changes when the on-site plant is the utility | ACTIVE — Data Centre Dynamics"
+    "Cybastion inks MoU with Endeavor Energy on power and data center projects in Afr | ANNOUNCED — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
@@ -94,21 +78,6 @@
         "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
         "value": "",
         "status": "ANNOUNCED"
-      },
-      {
-        "source": "Data Centre Dynamics",
-        "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
-        "agency": "Data Centre Dynamics",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
-        "value": "",
-        "status": "ACTIVE"
       }
     ]
   },
@@ -116,6 +85,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2026-12-31",
+      "file": "reports/daily-lemon-2026-12-31.pdf"
     },
     {
       "date": "2026-12-30",
@@ -228,10 +201,6 @@
     {
       "date": "2026-12-01",
       "file": "reports/daily-lemon-2026-12-01.pdf"
-    },
-    {
-      "date": "2026-11-30",
-      "file": "reports/daily-lemon-2026-11-30.pdf"
     }
   ]
 }
