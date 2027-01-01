@@ -1,83 +1,52 @@
 {
-  "date": "2026-12-31",
-  "timestamp": "Thursday 31 December 2026 — 11:41 AM AEST",
-  "pdf": "reports/daily-lemon-2026-12-31.pdf",
+  "date": "2027-01-01",
+  "timestamp": "Friday 01 January 2027 — 11:56 AM AEST",
+  "pdf": "reports/daily-lemon-2027-01-01.pdf",
   "stats": {
-    "leads": 2,
+    "leads": 1,
     "priority": 0,
     "trade": 0,
     "urgent": 0
   },
   "leads": [
     {
-      "source": "Google News",
-      "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control - The Star",
-      "agency": "Google News",
-      "close_date": "",
-      "urgency": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU3VaX2ZtbFh3cEJIMC1mcUt3VVNKcHRXdzhoNjdxMzRRRHJtX3lpaVY4bm54MUFiT3AzMGpab01kVXVNdmxyRmRRWXdpenA1SERLQ19MYzdUallSYW5RekR4QmcxOFFqcWp0RVoyTTQxcXpPQktlV3E1ZWVWaXFwVUs5TTd2aXNBT3dJSUJOWUlVQmpfRW82SmpLT0NrQXNDZkJTa19Tcl9vcUJhQjFWeFdRbjZQOFpNR2ZxQU9CUFFzeHpMcEN2amVFeW9pUXVDV3RfM1dOZU9KZ1A3SGsw?oc=5",
-      "state": "AU",
-      "region": "General",
-      "trade_match": false,
-      "priority": null,
-      "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control &nbsp;&nbsp; The Star",
-      "value": "",
-      "status": "ACTIVE"
-    },
-    {
       "source": "Data Centre Dynamics",
-      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
       "agency": "Data Centre Dynamics",
       "close_date": "",
       "urgency": "",
-      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
       "state": "AU",
       "region": "General",
       "trade_match": false,
       "priority": null,
-      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "summary": "Requires $8bn in additional capital spending",
       "value": "",
-      "status": "ANNOUNCED"
+      "status": "ACTIVE"
     }
   ],
   "action_items": [
     "ICN Gateway — Register free (15 min): gateway.icn.org.au — List: CNC joinery, bulkheads, access floors, NOC fitout, ceilings, partitions"
   ],
   "market_intel": [
-    "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up | ACTIVE — Google News",
-    "Cybastion inks MoU with Endeavor Energy on power and data center projects in Afr | ANNOUNCED — Data Centre Dynamics"
+    "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal | ACTIVE — Data Centre Dynamics"
   ],
   "by_state": {
     "AU": [
       {
-        "source": "Google News",
-        "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control - The Star",
-        "agency": "Google News",
-        "close_date": "",
-        "urgency": "",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU3VaX2ZtbFh3cEJIMC1mcUt3VVNKcHRXdzhoNjdxMzRRRHJtX3lpaVY4bm54MUFiT3AzMGpab01kVXVNdmxyRmRRWXdpenA1SERLQ19MYzdUallSYW5RekR4QmcxOFFqcWp0RVoyTTQxcXpPQktlV3E1ZWVWaXFwVUs5TTd2aXNBT3dJSUJOWUlVQmpfRW82SmpLT0NrQXNDZkJTa19Tcl9vcUJhQjFWeFdRbjZQOFpNR2ZxQU9CUFFzeHpMcEN2amVFeW9pUXVDV3RfM1dOZU9KZ1A3SGsw?oc=5",
-        "state": "AU",
-        "region": "General",
-        "trade_match": false,
-        "priority": null,
-        "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control &nbsp;&nbsp; The Star",
-        "value": "",
-        "status": "ACTIVE"
-      },
-      {
         "source": "Data Centre Dynamics",
-        "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+        "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
         "agency": "Data Centre Dynamics",
         "close_date": "",
         "urgency": "",
-        "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+        "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
         "state": "AU",
         "region": "General",
         "trade_match": false,
         "priority": null,
-        "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+        "summary": "Requires $8bn in additional capital spending",
         "value": "",
-        "status": "ANNOUNCED"
+        "status": "ACTIVE"
       }
     ]
   },
@@ -85,6 +54,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2027-01-01",
+      "file": "reports/daily-lemon-2027-01-01.pdf"
     },
     {
       "date": "2026-12-31",
@@ -197,10 +170,6 @@
     {
       "date": "2026-12-03",
       "file": "reports/daily-lemon-2026-12-03.pdf"
-    },
-    {
-      "date": "2026-12-01",
-      "file": "reports/daily-lemon-2026-12-01.pdf"
     }
   ]
 }
