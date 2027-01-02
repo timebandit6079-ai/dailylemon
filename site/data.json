@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "timestamp": "Friday 01 January 2027 — 11:56 AM AEST",
-  "pdf": "reports/daily-lemon-2027-01-01.pdf",
+  "date": "2027-01-02",
+  "timestamp": "Saturday 02 January 2027 — 11:58 AM AEST",
+  "pdf": "reports/daily-lemon-2027-01-02.pdf",
   "stats": {
     "leads": 1,
     "priority": 0,
@@ -54,6 +54,10 @@
     {
       "date": "TEST",
       "file": "reports/daily-lemon-TEST.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "file": "reports/daily-lemon-2027-01-02.pdf"
     },
     {
       "date": "2027-01-01",
@@ -166,10 +170,6 @@
     {
       "date": "2026-12-04",
       "file": "reports/daily-lemon-2026-12-04.pdf"
-    },
-    {
-      "date": "2026-12-03",
-      "file": "reports/daily-lemon-2026-12-03.pdf"
     }
   ]
 }
